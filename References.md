@@ -1,0 +1,16 @@
+- [1] D. Boneh, J. Bonneau, B. Bünz, B. Fisch, «[Verifiable Delay Functions](https://eprint.iacr.org/2018/601.pdf)» 2018.
+
+- [2] B. Wesolowski, «[Efficient Verifiable Delay Functions](https://eprint.iacr.org/2018/623.pdf)» EUROCRYPT, 2019.
+
+- [3] K. Pietrzak, «[Simple Verifiable Delay Functions](https://eprint.iacr.org/2018/627.pdf)» de ITCS, 2019.(
+
+- [4] L. D. Feo, S. Masson, C. Petit, A. Sanso «[Verifiable Delay Functions from Supersingular Isogenies and 
+Pairings](https://eprint.iacr.org/2019/166.pdf)» ASIACRYPT, 2019.
+
+- [5] D. Boneh, B. Bünz, B. Fisch, «[A Survey of Two Verifiable Delay Functions](https://eprint.iacr.org/2018/712.pdf)» 2018.
+
+- [6] L. Long, «[Binary Quadratic Forms](https://raw.githubusercontent.com/Chia-Network/chiavdf/main/classgroups.pdf)» Chia VDF Competition Guide, 2019.
+
+Also linked the Official [Chia VDF](https://github.com/Chia-Network/chiavdf) repository on GitHub.
+
+Additional information on [VDF Research page](https://vdfresearch.org/).
