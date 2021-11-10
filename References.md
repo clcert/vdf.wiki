@@ -2,6 +2,8 @@
 
 - [2] B. Wesolowski, «[Efficient Verifiable Delay Functions](https://eprint.iacr.org/2018/623.pdf)» EUROCRYPT, 2019.
 
+   - [2.1] B. Wesolowski, «[Efficient Verifiable Delay Functions](https://ir.cwi.nl/pub/30021/Wesolowski2020_Article_EfficientVerifiableDelayFuncti.pdf)» Journal of Cryptology, 2020.
+
 - [3] K. Pietrzak, «[Simple Verifiable Delay Functions](https://eprint.iacr.org/2018/627.pdf)» de ITCS, 2019.(
 
 - [4] L. D. Feo, S. Masson, C. Petit, A. Sanso «[Verifiable Delay Functions from Supersingular Isogenies and 
