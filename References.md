@@ -15,4 +15,6 @@ Pairings](https://eprint.iacr.org/2019/166.pdf)» ASIACRYPT, 2019.
 
 Also linked the Official [Chia VDF](https://github.com/Chia-Network/chiavdf) repository on GitHub.
 
-Additional information on [VDF Research page](https://vdfresearch.org/).
+## Interesting Links
+- Additional information on [VDF Research page](https://vdfresearch.org/).
+- See benchmark results on [Open Benchmarking](https://openbenchmarking.org/test/pts/chia-vdf), you can also include your own benchmak using [https://github.com/phoronix-test-suite/phoronix-test-suite/](https://github.com/phoronix-test-suite/phoronix-test-suite/), the command is: `phoronix-test-suite benchmark chia-vdf`.
